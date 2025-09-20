@@ -1,0 +1,3 @@
+Url http://localhost/login.do
+UserName Admin
+Password manager
